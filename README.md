@@ -1,6 +1,6 @@
 # Pedro Rezende
 
-Desenvolvedor focado em fundamentos sólidos antes de frameworks.
+Desenvolvedor focado em fundamentos sólidos.
 
 ## Tecnologias
 - PHP
